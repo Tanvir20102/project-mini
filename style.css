@@ -1,0 +1,456 @@
+/* **************************************************************************************************************************************************************** */
+/* ========================================================================== fonts =============================================================================== */
+/* **************************************************************************************************************************************************************** */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+/* **************************************************************************************************************************************************************** */
+/* ========================================================================== utility class =============================================================================== */
+/* **************************************************************************************************************************************************************** */
+.d-none {
+    display: none;
+}
+
+.absolute {
+    position: absolute;
+}
+
+/* **************************************************************************************************************************************************************** */
+/* ========================================================================== CSS Reset =========================================================================== */
+/* **************************************************************************************************************************************************************** */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #00AEEF;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* *************************************************************************************************************************************************************** */
+/* ========================================================================== navbar ============================================================================= */
+/* *************************************************************************************************************************************************************** */
+nav {
+    height: 10vh;
+    width: 100%;
+}
+
+nav .nav-container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+nav .nav-container .brand-logo {
+    height: 100%;
+    width: 50%;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 2vw;
+    background-color: white;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+nav .nav-container .brand-logo h2 {
+    font-size: 1.7em;
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    color: #00AEEF;
+    cursor: pointer;
+}
+
+nav .nav-container .menu {
+    height: 100%;
+    width: auto;
+    align-items: center;
+    margin-right: 2vw;
+}
+
+nav .nav-container .menu i {
+    font-size: 2em;
+    color: #00AEEF;
+    cursor: pointer;
+}
+
+.nav-dropdown {
+    height: 100%;
+    width: 100%;
+    background-color: #94949435;
+    backdrop-filter: blur(10px);
+    right: -100%;
+    top: 0;
+    z-index: 9;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.nav-dropdown .close-icon {
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 2vw;
+}
+
+.nav-dropdown .close-icon i {
+    font-size: 2em;
+    color: #006cef;
+    cursor: pointer;
+}
+
+.nav-dropdown .links {
+    height: calc(100% - 10vh);
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 7vw;
+}
+
+.nav-dropdown .links ul {
+    gap: 20px;
+    display: inline-flex;
+    flex-direction: column;
+}
+
+.nav-dropdown .links ul li {
+    list-style-type: none;
+    overflow-x: hidden;
+
+}
+
+.nav-dropdown .links ul li a {
+    text-decoration: none;
+    color: black;
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 3em;
+    position: relative;
+}
+
+.nav-dropdown .links ul li a::after {
+    content: "";
+    position: absolute;
+    height: 5px;
+    width: 100%;
+    background-color: #006cef;
+    border-radius: 20px;
+    bottom: 0;
+    left: 0;
+    transform: scaleX(0);
+    transition: 0.4s ease;
+    transform-origin: left bottom;
+}
+
+.nav-dropdown .links ul li a:hover::after {
+    transform: scaleX(1);
+    transform-origin: right bottom;
+}
+
+/* *************************************************************************************************************************************************************** */
+/* ========================================================================== Main seciton ======================================================================= */
+/* *************************************************************************************************************************************************************** */
+
+.main-wrapper {
+    height: calc(100% - 10vh);
+    width: 100%;
+}
+
+.main-wrapper .main-container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+
+.main-wrapper .main-container .main-left {
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 2vmin 5vmax;
+    font-size: 20px;
+    gap: 3vh;
+}
+
+.main-wrapper .main-container .main-left .main-heading {
+    height: auto;
+    width: auto;
+
+}
+
+.main-wrapper .main-container .main-left .main-heading h1 {
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    color: white;
+    font-size: 4em;
+    line-height: 1em;
+}
+
+.main-wrapper .main-container .main-left .heading-description {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff;
+    font-size: 1em;
+    margin-bottom: 50px;
+}
+
+.main-wrapper .main-container .main-left .info-container {
+    height: auto;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.main-wrapper .main-container .main-left .info-container .info-line p {
+    color: white;
+    font-size: 1em;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.main-wrapper .main-container .main-left .info-container .info-line p i {
+    color: #00AEEF;
+    padding: 10px 10px;
+    border-radius: 50%;
+    background-color: white;
+    margin-right: 15px;
+}
+
+.main-wrapper .main-container .main-right {
+    background-color: white;
+    width: 50%;
+    height: 100%;
+    font-size: 20px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.main-wrapper .main-container .main-right .cards-wrapper {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2vmax;
+}
+
+.main-wrapper .main-container .main-right .cards-wrapper .card {
+    min-height: 15vh;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2vw;
+    transition: transform 0.2s ease;
+}
+
+.main-wrapper .main-container .main-right .cards-wrapper .card .icon {
+    height: auto;
+    width: auto;
+
+}
+
+.main-wrapper .main-container .main-right .cards-wrapper .card .icon i {
+    color: white;
+    background-color: #00AEEF;
+    padding: 15px 15px;
+    border-radius: 50%;
+    font-size: 1.4em;
+}
+
+.main-wrapper .main-container .main-right .cards-wrapper .card .text {
+    height: auto;
+    width: auto;
+}
+
+.main-wrapper .main-container .main-right .cards-wrapper .card .text h1 {
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 1.59em;
+    margin-bottom: 5px;
+}
+
+.main-wrapper .main-container .main-right .cards-wrapper .card .text p {
+    font-size: 0.8em;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    color: #1f1f1f;
+}
+
+/* *************************************************************************************************************************************************************** */
+/* ========================================================================== Main seciton Responsive ============================================================ */
+/* *************************************************************************************************************************************************************** */
+@media only screen and (max-width: 1176px) {
+    .main-wrapper .main-container .main-right .cards-wrapper .card .icon i {
+        font-size: 1.2em;
+    }
+
+    .main-wrapper .main-container .main-right .cards-wrapper .card .text h1 {
+        font-size: 1.39em;
+    }
+
+    .main-wrapper .main-container .main-right .cards-wrapper .card .text p {
+        font-size: 0.6865em;
+    }
+
+    .main-wrapper .main-container .main-left .main-heading h1 {
+        font-size: 3em;
+    }
+
+    .main-wrapper .main-container .main-left .heading-description {
+        font-size: 0.8em;
+    }
+
+    .main-wrapper .main-container .main-left .info-container .info-line p {
+        font-size: 0.8em;
+    }
+}
+
+@media only screen and (max-width: 1024px) {
+    .main-wrapper .main-container .main-right .cards-wrapper .card {
+        width: 90%;
+    }
+}
+
+@media only screen and (max-width: 924px) {
+
+    .main-wrapper .main-container .main-left {
+        padding: 2vmin 4vmax;
+    }
+}
+
+@media only screen and (max-width: 904px) {
+    .main-wrapper .main-container {
+        flex-direction: column;
+        /* border: 2px white solid */
+    }
+
+    .main-wrapper {
+        /* border: 2px red solid; */
+        height: 120vh;
+    }
+
+    nav {
+        background-color: white;
+    }
+
+    .main-wrapper .main-container .main-left {
+        width: 100%;
+        align-items: center;
+    }
+
+    .main-wrapper .main-container .main-right {
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 652px) {
+    nav .nav-container {
+        justify-content: space-between;
+    }
+
+    nav .nav-container .brand-logo {
+        width: auto;
+    }
+
+    nav .nav-container .menu {
+        display: flex;
+    }
+    .nav-dropdown {
+        display: flex;
+    }
+}
+
+@media only screen and (max-width: 576px) {
+    .main-wrapper .main-container .main-right .cards-wrapper {
+        gap: 5vw;
+    }
+
+    .main-wrapper .main-container .main-right .cards-wrapper .card .icon i {
+        padding: 10px 10px;
+        font-size: 1em;
+    }
+
+    .main-wrapper .main-container .main-left {
+        align-items: flex-start;
+    }
+
+    .main-wrapper .main-container .main-right .cards-wrapper .card {
+        gap: 3vw;
+    }
+}
+
+@media only screen and (max-width: 482px) {
+    .main-wrapper .main-container .main-left .main-heading h1 {
+        font-size: 2.5em;
+    }
+
+    .main-wrapper .main-container .main-left .heading-description {
+        font-size: 0.789em;
+    }
+
+    .main-wrapper .main-container .main-left .info-container .info-line p {
+        font-size: 0.789em;
+        line-height: 2em;
+    }
+
+    .main-wrapper .main-container .main-left .info-container {
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 424px) {
+    .main-wrapper .main-container .main-left .info-container {
+        gap: 15px;
+    }
+}
+
+@media only screen and (max-width: 346px) {
+    .main-wrapper .main-container .main-left .main-heading h1 {
+        font-size: 2em;
+    }
+
+    .main-wrapper .main-container .main-left .heading-description {
+        font-size: 0.689em;
+
+    }
+
+    .main-wrapper .main-container .main-left .info-container .info-line p {
+        font-size: 0.589em;
+    }
+
+    .main-wrapper .main-container .main-left {
+        padding-left: 3vw;
+        padding-right: 3vw;
+    }
+}
